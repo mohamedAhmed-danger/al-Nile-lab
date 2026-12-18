@@ -9,3 +9,6 @@ token.json
 .env
 static/uploads/*
 !static/uploads/.gitkeep
+services/static/uploads/*
+waha_sessions1/
+logs/
